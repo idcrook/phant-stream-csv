@@ -35,7 +35,7 @@ function PhantStream(options) {
   events.EventEmitter.call(this);
 
   // apply the options
-  util._extend(this, options || {});
+  Object.assign(this, options || {});
 
   CSV.eol = '\n';
 
